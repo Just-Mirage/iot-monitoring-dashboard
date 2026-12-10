@@ -97,7 +97,7 @@ HTML_TEMPLATE = '''
 </head>
 <body>
     <header>
-        <h1>Arduino Telemetry Monitor</h1>
+        <h1>Arduino Telemetry Monitor v2</h1>
         <span id="mqtt-badge" class="badge">OFFLINE</span>
     </header>
     <div class="grid">
